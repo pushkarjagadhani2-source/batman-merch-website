@@ -1,0 +1,221 @@
+*{
+    background-color: rgb(0, 0, 0);
+}
+
+
+
+
+.p{
+    width: 1600px;
+    height: 100px;
+    object-fit: contain; 
+    z-index: -1; 
+    filter: brightness(120%);
+    
+
+}
+
+
+.navbar ul{
+    width: 3%;
+    height: 2%;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 250px;
+    z-index: 1;
+    display: flex;
+    gap: 20px;
+    font-size: 50px;
+    list-style: none;
+     color: white;
+     text-indent: 240px;
+     margin-top: 15px;
+     
+     brightness: 100%;
+     
+     
+     
+     
+}
+.navbar ul li :hover {
+  color: rgb(0, 0, 0);   
+  background-color: white;   
+}
+
+
+.content h1{
+    color: white;
+    z-index: 1;
+    position: relative;
+    bottom:1000px;
+    left: 150px;
+    font-size:70px;
+   background:transparent;
+   font-family: 'Anton', sans-serif;
+   
+   text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+               text-align: center;
+
+    
+}
+.pi{
+    position: relative;
+    bottom: 1320px;
+    left: 00px;
+    width: 40px;
+    height: 40px;
+    z-index: 1; 
+    filter: brightness(120%);
+    object-fit: contain;
+    right: 180px;
+     
+
+  
+}
+.content h2{
+    color: white;
+    z-index: 1;
+    position: relative;
+    bottom:1000px;
+    left: 100px;
+    font-size:30px;
+   background:transparent;
+   font-family: 'Anton', sans-serif;
+   
+   text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+               text-align: center;
+
+    
+}
+.pii{
+    position: relative;
+    bottom: 840px;
+    left: 00px;
+    width: 40px;
+    height: 40px;
+    z-index: 1; 
+    filter: brightness(120%);
+    object-fit: cover;
+    right: 180px;
+    transition: transform 0.3s ease;
+}
+.o{
+    color: white;
+     text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+           position: relative;
+    bottom: 520px;   
+    background:transparent;  
+    font-size: 50px;
+    transition: background-image 0.3s ease;
+   
+  
+
+}
+.piii{
+    position: relative;
+    bottom: 940px;
+    left: 500px;
+    width: 40px;
+    height: 40px;
+    z-index: 1; 
+    filter: brightness(120%);
+    object-fit: cover;
+    right: 180px;
+    transition: transform 0.3s ease;
+}
+.o1{
+    color: white;
+     text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+           position: relative;
+    bottom: 620px;   
+    background:transparent;  
+    font-size: 50px;
+    left: 470px;
+}
+.piiii{
+    position: relative;
+    bottom: 1040px;
+    left: 1000px;
+    width: 40px;
+    height: 40px;
+    z-index: 1; 
+    filter: brightness(120%);
+    object-fit: cover;
+    right: 180px;
+    transition: transform 0.3s ease;
+}
+.o2{
+    color: white;
+     text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+           position: relative;
+    bottom: 720px;   
+    background:transparent;  
+    font-size: 50px;
+    left: 1030px;
+}
+.piiiii{
+    position: relative;
+    bottom: 1140px;
+    left: 1500px;
+    width: 40px;
+    height: 40px;
+    z-index: 1; 
+    filter: brightness(120%);
+    object-fit: cover;
+    right: 180px;
+    transition: transform 0.3s ease;
+}
+.o3{
+    color: white;
+     text-shadow: 0 0 20px rgba(255, 215, 0, 0.8),
+               0 0 40px rgba(255, 215, 0, 0.6),
+               0 0 60px rgba(255, 215, 0, 0.4);
+           position: relative;
+    bottom: 820px;   
+    background:transparent;  
+    font-size: 50px;
+    left: 1550px;
+}
+
+ .pii:hover{
+transform:scale(1.2);
+
+}
+
+ .piii:hover{
+transform:scale(1.2);
+
+}
+ .piiii:hover{  
+   transform:scale(1.2);
+}
+    .piiiii:hover{
+   transform:scale(1.2);   
+    }   
+
+    .dark{
+        position: relative;
+        bottom: 500px;
+        object-fit: cover;
+        left:200px;
+
+        
+
+    }
+    .super{
+        position: relative;
+        bottom: 900px;
+        object-fit: cover;
+        left:800px;
+    }
