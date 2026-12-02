@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Knight Armory — Gotham Night Patrol Outfitters</title>
+<meta name="description" content="Tactical apparel and field relics for whoever answers when the signal cuts through the fog over Gotham.">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Oswald:wght@400;500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg class="sr-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <symbol id="bat-mark" viewBox="0 0 100 60">
+      <path d="M50,9 C46,1 36,0 30,6 C19,11 4,17 0,32 C14,29 24,33 29,26 C28,36 19,41 9,47 C24,43 34,39 38,31 C40,41 39,51 34,57 C44,52 48,43 50,36 C52,43 56,52 66,57 C61,51 60,41 62,31 C66,39 76,43 91,47 C81,41 72,36 71,26 C76,33 86,29 100,32 C96,17 81,11 70,6 C64,0 54,1 50,9 Z"/>
+    </symbol>
+    <symbol id="icon-hoodie" viewBox="0 0 120 120">
+      <path d="M60 8 C40 8 34 20 32 28 L14 40 L22 58 L34 50 L34 100 C34 108 40 112 48 112 L72 112 C80 112 86 108 86 100 L86 50 L98 58 L106 40 L88 28 C86 20 80 8 60 8 Z" />
+      <path d="M46 30 C46 42 52 50 60 50 C68 50 74 42 74 30" />
+      <use href="#bat-mark" x="42" y="66" width="36" height="21.6" />
+    </symbol>
+    <symbol id="icon-jacket" viewBox="0 0 120 120">
+      <path d="M60 10 L40 22 L18 30 L10 54 L26 60 L32 48 L32 108 L60 114 L88 108 L88 48 L94 60 L110 54 L102 30 L80 22 Z"/>
+      <path d="M60 10 L52 34 L60 46 L68 34 Z"/>
+      <line x1="60" y1="50" x2="60" y2="108"/>
+      <use href="#bat-mark" x="42" y="66" width="36" height="21.6" />
+    </symbol>
+    <symbol id="icon-tee" viewBox="0 0 120 120">
+      <path d="M60 12 C50 12 44 18 44 18 L16 30 L22 54 L40 46 L40 108 L80 108 L80 46 L98 54 L104 30 L76 18 C76 18 70 12 60 12 Z"/>
+      <path d="M46 16 C46 28 52 34 60 34 C68 34 74 28 74 16"/>
+      <use href="#bat-mark" x="44" y="56" width="32" height="19.2" />
+    </symbol>
+    <symbol id="icon-cap" viewBox="0 0 120 120">
+      <path d="M20 66 C20 40 38 24 60 24 C82 24 100 40 100 66 Z"/>
+      <path d="M20 66 L4 72 L4 80 L22 76 Z"/>
+      <line x1="14" y1="66" x2="106" y2="66"/>
+      <use href="#bat-mark" x="44" y="38" width="32" height="19.2" />
+    </symbol>
+    <symbol id="icon-keychain" viewBox="0 0 120 120">
+      <circle cx="60" cy="24" r="14"/>
+      <path d="M60 38 L60 60 M46 60 L74 60 L68 100 L52 100 Z"/>
+      <use href="#bat-mark" x="44" y="70" width="32" height="19.2" />
+    </symbol>
+    <symbol id="icon-vest" viewBox="0 0 120 120">
+      <path d="M40 14 L18 24 L10 46 L22 52 L28 42 L28 106 L52 112 L52 60 L68 60 L68 112 L92 106 L92 42 L98 52 L110 46 L102 24 L80 14 L68 26 L52 26 Z"/>
+      <line x1="40" y1="14" x2="52" y2="26"/>
+      <line x1="80" y1="14" x2="68" y2="26"/>
+      <use href="#bat-mark" x="42" y="64" width="36" height="21.6" />
+    </symbol>
+    <symbol id="icon-mug" viewBox="0 0 120 120">
+      <path d="M28 30 L84 30 L84 88 C84 98 76 104 66 104 L46 104 C36 104 28 98 28 88 Z"/>
+      <path d="M84 42 C100 42 100 74 84 74"/>
+      <use href="#bat-mark" x="38" y="54" width="32" height="19.2" />
+    </symbol>
+    <symbol id="icon-poster" viewBox="0 0 120 120">
+      <rect x="18" y="14" width="84" height="92" rx="2"/>
+      <rect x="30" y="26" width="60" height="52"/>
+      <use href="#bat-mark" x="42" y="40" width="36" height="21.6" />
+      <line x1="30" y1="90" x2="90" y2="90"/>
+      <line x1="30" y1="96" x2="70" y2="96"/>
+    </symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24">
+      <path d="M6 8h12l-1 12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z"/>
+      <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <line x1="5" y1="5" x2="19" y2="19"/>
+      <line x1="19" y1="5" x2="5" y2="19"/>
+    </symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><line x1="12" y1="5" x2="12" y2="19"/></symbol>
+  </defs>
+</svg>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="48" class="brand-ring"/>
+        <use href="#bat-mark" x="18" y="38" width="64" height="38.4" class="brand-bat"/>
+      </svg>
+      <span class="brand-word">Dark Knight<em>Armory</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop">The Armory</a>
+      <a href="#about">Dossier</a>
+      <a href="#contact">Send Signal</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="cartToggle" aria-label="Open cart" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24"><use href="#icon-bag"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="skyline" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Est. Gotham City — Night Patrol Division</p>
+        <h1>GEAR FORGED<br>IN <em>SHADOW</em></h1>
+        <p class="hero-sub">Tactical apparel and field-tested relics, cut for whoever answers when the signal cuts through the fog over the harbor.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Enter the Armory</a>
+          <a href="#about" class="btn btn-ghost">Read the Dossier</a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="signal-beam"></div>
+        <svg class="bat-signal" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="46" class="signal-ring signal-ring-1"/>
+          <circle cx="50" cy="50" r="36" class="signal-ring signal-ring-2"/>
+          <use href="#bat-mark" x="18" y="38" width="64" height="38.4" class="signal-bat"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>FREE SHIPPING OVER $150</span><span class="dot">✦</span>
+      <span>LIMITED MIDNIGHT DROP</span><span class="dot">✦</span>
+      <span>ARKHAM-GRADE STITCHING</span><span class="dot">✦</span>
+      <span>NO CAPES. NO EXCEPTIONS.</span><span class="dot">✦</span>
+      <span>FREE SHIPPING OVER $150</span><span class="dot">✦</span>
+      <span>LIMITED MIDNIGHT DROP</span><span class="dot">✦</span>
+      <span>ARKHAM-GRADE STITCHING</span><span class="dot">✦</span>
+      <span>NO CAPES. NO EXCEPTIONS.</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <section class="shop" id="shop">
+    <div class="section-head">
+      <p class="eyebrow">The Collection</p>
+      <h2>THE ARMORY</h2>
+      <p class="section-sub">Eight pieces, field-tested over eleven wet Gotham winters.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card card-feature" data-id="hoodie-01" data-name="Bat-Signal Pullover Hoodie" data-price="86.50">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-hoodie"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Apparel</span>
+          <h3>Bat-Signal Pullover Hoodie</h3>
+          <p class="card-desc">Brushed fleece with a screen-printed emblem that only shows true black under streetlight.</p>
+          <div class="card-foot">
+            <span class="price">$86.50</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="jacket-01" data-name="Gotham PD Riot Jacket" data-price="146.75">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-jacket"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Outerwear</span>
+          <h3>Gotham PD Riot Jacket</h3>
+          <p class="card-desc">Water-resistant shell, reinforced elbows, a collar that shrugs off harbor wind.</p>
+          <div class="card-foot">
+            <span class="price">$146.75</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="tee-01" data-name="Wayne Tech Long-Sleeve Tee" data-price="38.20">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-tee"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Apparel</span>
+          <h3>Wayne Tech Long-Sleeve Tee</h3>
+          <p class="card-desc">Combed cotton, boxy fit, a chest print that fades to a whisper after fifty washes.</p>
+          <div class="card-foot">
+            <span class="price">$38.20</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="cap-01" data-name="Arkham Night Watch Cap" data-price="27.60">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-cap"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Headwear</span>
+          <h3>Arkham Night Watch Cap</h3>
+          <p class="card-desc">Six-panel structured crown, embroidered emblem, curved brim for low-light stakeouts.</p>
+          <div class="card-foot">
+            <span class="price">$27.60</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="keychain-01" data-name="Grapple-Hook Keychain" data-price="16.90">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-keychain"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Accessory</span>
+          <h3>Grapple-Hook Keychain</h3>
+          <p class="card-desc">Die-cast zinc alloy, weighted for a satisfying drop, holds up to nine keys.</p>
+          <div class="card-foot">
+            <span class="price">$16.90</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card card-feature" data-id="vest-01" data-name="Kevlar-Weave Field Vest" data-price="212.35">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-vest"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Gear</span>
+          <h3>Kevlar-Weave Field Vest</h3>
+          <p class="card-desc">Layered ballistic-weave fabric built for cosplay and cold nights alike — not rated for actual gunfire.</p>
+          <div class="card-foot">
+            <span class="price">$212.35</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="mug-01" data-name="Bat-Signal Enamel Mug" data-price="19.75">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-mug"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Drinkware</span>
+          <h3>Bat-Signal Enamel Mug</h3>
+          <p class="card-desc">Camp-style enamel steel, chip-resistant rim, holds a full pot of stakeout coffee.</p>
+          <div class="card-foot">
+            <span class="price">$19.75</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="poster-01" data-name="Gotham Skyline Litho Print" data-price="44.30">
+        <div class="card-media"><svg class="product-icon" viewBox="0 0 120 120"><use href="#icon-poster"/></svg></div>
+        <div class="card-body">
+          <span class="tag">Print</span>
+          <h3>Gotham Skyline Litho Print</h3>
+          <p class="card-desc">Archival matte litho, 18×24, skyline etched with the signal caught mid-beam.</p>
+          <div class="card-foot">
+            <span class="price">$44.30</span>
+            <button class="btn btn-add" type="button">Add to Arsenal</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-copy">
+      <p class="eyebrow">Field Dossier</p>
+      <h2>NOT AFFILIATED.<br>JUST OBSESSED.</h2>
+      <p>Dark Knight Armory started in a Burnside walk-up as a patch-and-pin table, then grew into a full outfitter for people who take their night-city aesthetic seriously. Every seam is stress-tested by a tailor who used to work costume shops for the Gotham Rep theatre — she has opinions about zipper pulls and she is always right.</p>
+      <p>We ship out of a single warehouse on the east side of the harbor, six days a week, rain or otherwise.</p>
+    </div>
+    <dl class="stat-list">
+      <div class="stat"><dt>Stitch density</dt><dd>11.3 / cm</dd></div>
+      <div class="stat"><dt>Winters field-tested</dt><dd>11</dd></div>
+      <div class="stat"><dt>Return window</dt><dd>37 days</dd></div>
+      <div class="stat"><dt>Cities shipped to</dt><dd>214</dd></div>
+    </dl>
+  </section>
+
+  <section class="newsletter" id="contact">
+    <div class="newsletter-inner">
+      <div>
+        <p class="eyebrow">Stay Briefed</p>
+        <h2>JOIN THE NIGHT PATROL</h2>
+        <p class="section-sub">Restock alerts, midnight drops, and the occasional dispatch from the warehouse floor. No spam, no signal flares unless it matters.</p>
+      </div>
+      <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="newsletterForm" class="newsletter-form">
+        <input type="hidden" name="form-name" value="newsletter" />
+        <p class="hp-field"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <div class="field-row">
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input type="email" id="newsletterEmail" name="email" placeholder="you@gothamharbor.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <p class="form-note" id="newsletterNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#home" class="brand brand-footer">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="48" class="brand-ring"/>
+        <use href="#bat-mark" x="18" y="38" width="64" height="38.4" class="brand-bat"/>
+      </svg>
+      <span class="brand-word">Dark Knight<em>Armory</em></span>
+    </a>
+    <nav class="footer-nav">
+      <a href="#shop">The Armory</a>
+      <a href="#about">Dossier</a>
+      <a href="#contact">Send Signal</a>
+    </nav>
+    <p class="footer-note">Fan-made outfitter. Not affiliated with DC Comics or Warner Bros. Gotham City coordinates withheld for security.</p>
+    <p class="footer-copy">© 2026 Dark Knight Armory. All shadows reserved.</p>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Your Arsenal</h2>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart">
+      <svg class="icon" viewBox="0 0 24 24"><use href="#icon-close"/></svg>
+    </button>
+  </div>
+  <div class="drawer-items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">
+      <svg class="icon icon-lg" viewBox="0 0 24 24"><use href="#icon-bag"/></svg>
+      <p>The utility belt is empty.</p>
+      <a href="#shop" class="btn btn-ghost">Browse the Armory</a>
+    </div>
+  </div>
+  <div class="drawer-foot" id="drawerFoot">
+    <div class="subtotal-row">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">$0.00</span>
+    </div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-backdrop" id="modalBackdrop"></div>
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-inner">
+    <button class="icon-btn modal-close" id="modalClose" aria-label="Close checkout">
+      <svg class="icon" viewBox="0 0 24 24"><use href="#icon-close"/></svg>
+    </button>
+    <div id="checkoutFormWrap">
+      <p class="eyebrow">Final Transmission</p>
+      <h2>DISPATCH ORDER</h2>
+      <p class="section-sub">This isn't a live payment gateway — submitting logs your order with the warehouse crew, who will follow up by email to confirm and invoice.</p>
+      <form name="order" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="orderForm">
+        <input type="hidden" name="form-name" value="order" />
+        <input type="hidden" name="order-summary" id="orderSummary" />
+        <p class="hp-field"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <div class="field-group">
+          <label for="orderName">Full name</label>
+          <input type="text" id="orderName" name="name" required>
+        </div>
+        <div class="field-group">
+          <label for="orderEmail">Email</label>
+          <input type="email" id="orderEmail" name="email" required>
+        </div>
+        <div class="field-group">
+          <label for="orderAddress">Shipping address</label>
+          <textarea id="orderAddress" name="address" rows="2" required></textarea>
+        </div>
+        <div class="field-group">
+          <label for="orderNotes">Notes (sizing, delivery instructions)</label>
+          <textarea id="orderNotes" name="notes" rows="2"></textarea>
+        </div>
+        <div class="order-review" id="orderReview"></div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Dispatch</button>
+      </form>
+    </div>
+    <div id="checkoutSuccess" class="checkout-success" hidden>
+      <svg class="brand-mark success-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="48" class="brand-ring"/>
+        <use href="#bat-mark" x="18" y="38" width="64" height="38.4" class="brand-bat"/>
+      </svg>
+      <h2>SIGNAL RECEIVED</h2>
+      <p>Your order is logged. Expect an email from the warehouse crew within one business day to confirm details and payment.</p>
+      <button class="btn btn-ghost" id="successClose">Back to the Armory</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
